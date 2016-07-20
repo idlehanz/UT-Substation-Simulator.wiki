@@ -2,7 +2,7 @@ Welcome to the EPRI-Substation-Simulator wiki!
 
 This is where you will see notes on building the simulator, see the progression of the project over time, and tips and tricks for working in the Blender and/or Unity environment.
 
-#Editing in Unity#
+##Editing in Unity##
 
 First, get the latest version of Unity at: [Unity 3d download](http://unity3d.com/get-unity/download)
 
