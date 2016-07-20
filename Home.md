@@ -8,8 +8,6 @@ First, get the latest version of Unity at: [Unity 3d download](http://unity3d.co
 
 Next, you will probably want Blender to create or modify 3D objects. [Blender download](https://www.blender.org/download/)
 
-**Tip** Unity has great tools for lighting and materials. Blender is far better for meshes (the forms of 3D objects) but Unity has lots of tutorials and an easy-to-use interface for materials, with effects like transparency and metallics.
-
 ##Using GitHub##
 
 ####The Very Basics####
