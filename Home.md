@@ -10,6 +10,19 @@ Next, you will probably want Blender to create or modify 3D objects. [Blender do
 
 **Tip** Unity has great tools for lighting and materials. Blender is far better for meshes (the forms of 3D objects) but Unity has lots of tutorials and an easy-to-use interface for materials, with effects like transparency and metallics.
 
+##Using GitHub##
+
+####The Very Basics####
+
+If you're new to GitHub, the first thing you should do is download the GitHub Desktop app here: GitHub Desktop Download 
+
+Once the app is installed, open it and log in to your GitHub account. Follow the tutorial if you'd like. Then, go to the repository homepage. Click "Clone or Download," and select "Open in Desktop." The app has created a GitHub folder within your Documents folder; let it clone the repository there for ease of access. This may take some time.
+
+When it's through, a copy of the entire project should be stored on your computer. Any edits you make are to this copy, and you'll have to use a pull request to merge your edits to the main repository, known as the master branch. The app's tutorial explains this somewhat, and an explanation more specific to Unity projects is available later in this Wiki.
+
+The tree at the top of the screen shows a history of forks and merges. The open circle at the end shows pending changes you've made locally; if there are none, it gives the option of opening the repository in your file explorer, where you can make changes.
+
+
 ##Version Information##
 
 * Release 1 - UT class, 2015, Original effort, created substation yard, transformers and control house
