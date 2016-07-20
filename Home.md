@@ -22,6 +22,8 @@ When it's through, a copy of the entire project should be stored on your compute
 
 The tree at the top of the screen shows a history of forks and merges. The open circle at the end shows pending changes you've made locally; if there are none, it gives the option of opening the repository in your file explorer, where you can make changes.
 
+[Next>>](https://github.com/idlehanz/EPRI-Substation-Simulator/wiki/Using-the-Programs-Together)
+
 
 ##Version Information##
 
