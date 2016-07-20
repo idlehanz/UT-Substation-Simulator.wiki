@@ -3,8 +3,11 @@ Welcome to the EPRI-Substation-Simulator wiki!
 This is where you will see notes on building the simulator, see the progression of the project over time, and tips and tricks for working in the Blender and/or Unity environment.
 
 ##Getting Started with GitHub##
+####The Very Basics####
 
 If you're new to GitHub, the first thing you should do is download the GitHub Desktop app here: [GitHub Desktop Download] (https://desktop.github.com/) 
+
+This will allow you to more easily interact with the repository. 
 
 ##Editing in Unity##
 
