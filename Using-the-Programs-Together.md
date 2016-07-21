@@ -6,8 +6,6 @@ To view or edit the substation project, you must first open Unity. Select the ic
 
 Unity will open the project.  If nothing appears in the middle of the screen, go to File---Open Scene---_Scenes---Substation---Open.  Make any edits necessary and save the scene and the project.  Please keep the file tree neat by placing assets into appropriate folders, especially when importing prefabs or materials.
 
-The current errors in the console are related to the recent version control implemented and are being fixed, but they do not affect the model's functions at the moment.
-
 ####Preparing to Merge####
 
 Once you've made all your edits and saved them, you're ready to merge.
@@ -20,7 +18,11 @@ Also, though the gitignore file included in EPRI-Substation-Simulator should exc
 
 ####Merging Your Project####
 
-Open the GitHub desktop app.  Select the EPRI-Substation-Simulator repository.  The middle screen of the app should show any changes you've made to the folder, or read "No local changes" if no edits have been made.    
+Open the GitHub desktop app.  Select the EPRI-Substation-Simulator repository.  The middle screen of the app should show any changes you've made to the folder, or read "No local changes" if no edits have been made.  Give your commit a name and description, and select "Commit to Master."  When it's finished loading, click "Sync" toward the upper right-hand corner.
+
+To check that your commit did in fact sync with the main GitHub repository, find the icon of a square with an arrow pointing toward the right-hand corner labeled "GitHub." The alt text should read "View this commit on github.com." When clicked, the icon should take you to a webpage documenting your commit.
+
+You are officially a contributor. 
 
 ##Using Blender with Unity##
 
