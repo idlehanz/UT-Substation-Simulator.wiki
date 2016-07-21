@@ -1,6 +1,14 @@
 ##Using GitHub with Unity##
 
-####Opening Your Project####
+There are three major steps to making and committing changes to the model:
+
+[1. Open the substation model](https://github.com/idlehanz/EPRI-Substation-Simulator/wiki/Using-the-Programs-Together#opening-your-project)
+
+[2. Prepare your project for merging](https://github.com/idlehanz/EPRI-Substation-Simulator/wiki/Using-the-Programs-Together#preparing-to-merge)
+
+[3. Merge your changes](https://github.com/idlehanz/EPRI-Substation-Simulator/wiki/Using-the-Programs-Together#merging-your-project)
+
+####Opening the Substation Model####
 
 To view or edit the substation project, you must first open Unity.
  
