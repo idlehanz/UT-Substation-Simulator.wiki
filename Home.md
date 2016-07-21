@@ -10,9 +10,9 @@ Next, you will probably want Blender to create or modify 3D objects. [Blender do
 
 If you're using textures with your materials, consider GIMP for editing and resizing; square textures with sidelegnths powers of 2 are easiest on Unity (eg 128 x 128, 254 x 254) and PNG is the preferred filetype. [GIMP download] (http://www.gimp.org/downloads/)
 
-##Using GitHub##
+##The Very Basics##
 
-####The Very Basics####
+####Using GitHub####
 
 If you're new to GitHub, the first thing you should do is download the GitHub Desktop app here: [GitHub Desktop Download] (https://desktop.github.com/) 
 
@@ -22,7 +22,7 @@ When it's through, a copy of the entire project should be stored on your compute
 
 The tree at the top of the screen shows a history of forks and merges. The open circle at the end shows pending changes you've made locally; if there are none, it gives the option of opening the repository in your file explorer, where you can make changes.
 
-##Learning Unity##
+####Learning Unity####
 
 If you're new, Unity looks complicated, but its [documentation is good] (http://docs.unity3d.com/Manual/index.html) and there are [lots of tutorials](http://unity3d.com/learn/tutorials).  Most quick questions and error messages have been solved somewhere on Google, in Unity's forums or StackOverflow.  
 
