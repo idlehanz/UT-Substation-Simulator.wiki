@@ -8,6 +8,8 @@ First, get the latest version of Unity at: [Unity 3d download](http://unity3d.co
 
 Next, you will probably want Blender to create or modify 3D objects. [Blender download](https://www.blender.org/download/)
 
+If you're using textures with your materials, consider GIMP for editing and resizing; square textures with sidelegnths powers of 2 are easiest on Unity (eg 128 x 128, 254 x 254) and PNG is the preferred filetype. [GIMP download] (http://www.gimp.org/downloads/)
+
 ##Using GitHub##
 
 ####The Very Basics####
