@@ -1,3 +1,5 @@
+You'll primarily be [using GitHub with Unity](https://github.com/idlehanz/EPRI-Substation-Simulator/wiki/Using-the-Programs-Together#using-github-with-unity) or [using Blender with Unity.](https://github.com/idlehanz/EPRI-Substation-Simulator/wiki/Using-the-Programs-Together#using-blender-with-unity)
+
 ##Using GitHub with Unity##
 
 There are three major steps to making and committing changes to the model:
