@@ -16,7 +16,7 @@ To view or edit the substation project, you must first open Unity.
  
 1. Select the icon towards the upper right corner that says "Open." 
  
-2. Open the EPRI-Substation-Simulator folder (cloned according to the instructions above).
+2. Open the EPRI-Substation-Simulator folder, which you should have cloned to your computer using the instructions [here](https://github.com/idlehanz/EPRI-Substation-Simulator/wiki#using-github)
 
 3. Find the Power Substation Simulator folder.
 
@@ -56,11 +56,4 @@ You are officially a contributor.
 
 ##Using Blender with Unity##
 
-When you create an object in Blender, do not save it for import as a blend file. It gets kind of buggy when Unity attempts to render it. Export it as an fbx file into the Prefabs folder within the Unity project files.  If you need to edit it later, Blender does support the import of .fbx extensions.
-
-Also note that Unity has fairly advanced lighting and materials tools.  Though Blender has similar capabilities, you may find Unity's tools more user-friendly and better-documented.  Blender is far better for creating meshes, but unless you're already familiar with Blender, keep Unity in mind when creating materials. 
-
-####Note on Moving/Physics-Affected Objects####
-
-Blender has its own physics engine, but Unity does not support all of Blender's physics--namely, Unity doesn't include soft-body physics.  Armatures should be made in Blender but physics should be applied in Unity.  
-
+When you create an object in Blender, do not save it for import as a blend file. It gets kind of buggy when Unity attempts to render it. Export it as an fbx file into the Prefabs folder within the Unity project files.  If you need to edit it later, Blender does support the import of .fbx exte
