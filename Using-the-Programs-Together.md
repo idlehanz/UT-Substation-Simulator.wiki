@@ -16,7 +16,7 @@ To view or edit the substation project, you must first open Unity.
  
 1. Select the icon towards the upper right corner that says "Open." 
  
-2. Open the EPRI-Substation-Simulator folder, which you should have cloned to your computer using the instructions [here](https://github.com/idlehanz/EPRI-Substation-Simulator/wiki#using-github)
+2. Open the EPRI-Substation-Simulator folder, which you can clone to your computer using the instructions [here.](https://github.com/idlehanz/EPRI-Substation-Simulator/wiki#using-github)
 
 3. Find the Power Substation Simulator folder.
 
