@@ -14,9 +14,12 @@ There are three major steps to making and committing changes to the model:
 
 To view or edit the substation project, you must first open Unity.
  
-1.Select the icon towards the upper right corner that says "Open."  
+1.Select the icon towards the upper right corner that says "Open." 
+ 
 2.Open the EPRI-Substation-Simulator folder (cloned according to the instructions above).
+
 3.Find the Power Substation Simulator folder.
+
 4.Choose "Select Folder" toward the bottom right of the window.
 
 ![Should look almost identical to this](https://github.com/emmakbat/EPRI-Wiki-Images/blob/master/Opening%20in%20Unity.PNG)
