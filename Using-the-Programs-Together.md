@@ -56,4 +56,10 @@ You are officially a contributor.
 
 ##Using Blender with Unity##
 
-When you create an object in Blender, do not save it for import as a blend file. It gets kind of buggy when Unity attempts to render it. Export it as an fbx file into the Prefabs folder within the Unity project files.  If you need to edit it later, Blender does support the import of .fbx exte
+When you create an object in Blender, do not save it for import as a blend file. It gets kind of buggy when Unity attempts to render it. Export it as an fbx file into the Prefabs folder within the Unity project files.  If you need to edit it later, Blender does support the import of .fbx files.
+
+Also note that Unity has fairly advanced lighting and materials tools. Though Blender has similar capabilities, you may find Unity's tools more user-friendly and better-documented. Blender is far better for creating meshes, but unless you're already familiar with Blender, keep Unity in mind when creating materials.
+
+**Note on Moving/Physics-Affected Objects**
+
+Blender has its own physics engine, but Unity does not support all of Blender's physics--namely, Unity doesn't include soft-body physics. Armatures should be made in Blender but physics should be applied in Unity.
