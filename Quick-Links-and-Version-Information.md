@@ -8,13 +8,15 @@ Here's a collection of links to documentation and manuals you may find useful in
 
 [Unity Video Tutorials](http://unity3d.com/learn/tutorials)
 
+[Unity Art Asset Best Practices](http://docs.unity3d.com/500/Documentation/Manual/HOWTO-ArtAssetBestPracticeGuide.html)--great protocol for creating/importing assets
+
 [Answers Forum](http://answers.unity3d.com/?_ga=1.19195966.766119302.1467126236)--see if someone else has already asked your question, or pose one to the community
 
 ####Blender####
 
 [Blender Manual](https://www.blender.org/manual/contents.html)
 
-[Blender Wikibook](https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro)
+[Blender Wikibook](https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro)--very good text-based Blender tutorials
 
 ####GIMP####
 
