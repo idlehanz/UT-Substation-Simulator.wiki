@@ -34,10 +34,3 @@ The tree at the top of the screen shows a history of branches, changes, and merg
 If you're new, Unity looks complicated, but its [documentation is good] (http://docs.unity3d.com/Manual/index.html) and there are [lots of tutorials](http://unity3d.com/learn/tutorials).  Most quick questions and error messages have been solved somewhere on Google, in Unity's forums or StackOverflow.  
 
 [**Next (Using the Programs Together)>>**](https://github.com/idlehanz/EPRI-Substation-Simulator/wiki/Using-the-Programs-Together)
-
-
-##Version Information##
-
-* Release 1 - UT class, 2015, Original effort, created substation yard, transformers and control house
-* Release 2 - (Emma Batson, EPRI intern) - added "swing set", external distribution pole, and wires (Emma also cleaned up the github resources)
-* Release 3 - UT class, 2016, Adding the "squirrel scenario"
