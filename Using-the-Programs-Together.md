@@ -56,6 +56,8 @@ You are officially a contributor.
 
 ##Using Blender with Unity##
 
+First, Unity's manual has a good, quick guide to [Art Asset Best Practices](http://docs.unity3d.com/500/Documentation/Manual/HOWTO-ArtAssetBestPracticeGuide.html) which you should check out if you've got any questions after reading this Wiki.
+
 ####Protocol####
 
 When you create an object in Blender, do not save it for import as a blend file. It gets kind of buggy when Unity attempts to render it. Export it as an fbx file into the Prefabs folder within the Unity project files.  If you need to edit it later, Blender does support the import of .fbx files.
