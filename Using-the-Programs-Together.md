@@ -64,9 +64,11 @@ When you create an object in Blender, do not save it for import as a blend file.
 
 When creating an object in Blender with multiple meshes, select all meshes that will use the same material and press Ctrl + J to merge them into one object.  This takes less power to render and makes applying materials in Unity much easier.
 
-####Tips####
+####Materials and Textures####
 
 Also note that Unity has fairly advanced lighting and materials tools. Though Blender has similar capabilities, you may find Unity's tools more user-friendly and better-documented. Blender is far better for creating meshes, but unless you're already familiar with Blender, keep Unity in mind when creating materials.
+
+When creating non-uniform textures (brick, rock, wood) use seamless textures if possible and try not to make the tile's repetition obvious. 
 
 Detailed textures, on the other hand, should be created in Blender using a process called UV Mapping.  This will allow you to make a texture that is not repeated on all faces of an object, useful in this simulation for things such as exit signs. Explanations of UV mapping can be found [here (Blender's documentation)](https://www.blender.org/manual/render/blender_render/textures/mapping/introduction.html) and [here (helpful Wikibook)](https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/UV_Map_Basics) if you're interested in this technique.
 
