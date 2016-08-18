@@ -24,7 +24,7 @@ Once the app is installed, open it and log in to your GitHub account. Follow the
 
 ![Cloning the project](https://github.com/emmakbat/EPRI-Wiki-Images/blob/master/Substation%20GitHub%20Home.PNG)
 
-When it's through, a copy of the entire project should be stored on your computer. Any edits you make are to this copy, and you'll have to use a pull request to merge your edits to the main repository, known as the master branch. The app's tutorial explains this somewhat, and an explanation more specific to Unity projects is available [here.](https://github.com/idlehanz/EPRI-Substation-Simulator/wiki/Using-the-Programs-Together#using-github-with-unity)
+When it's through, a copy of the entire project should be stored on your computer. Any edits you make are to this copy, and you'll have to commit and sync to merge your edits to the main repository, known as the master branch. The app's tutorial explains this somewhat, and an explanation more specific to Unity projects is available [here.](https://github.com/idlehanz/EPRI-Substation-Simulator/wiki/Using-the-Programs-Together#using-github-with-unity)
 
 The tree at the top of the screen shows a history of branches, changes, and merges. The open circle at the end shows pending changes you've made locally; if there are none, it gives the option of opening the repository in your file explorer, where you can make changes.
 
