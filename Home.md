@@ -1,4 +1,6 @@
-Welcome to the EPRI-Substation-Simulator wiki!
+Welcome to the University of Tennessee Substation-Simulator wiki!
+
+This is an EPRI suggested and mentored project for University of Tennessee seniors. 
 
 This is where you will see notes on building the simulator, see the progression of the project over time, and tips and tricks for working in the Blender and/or Unity environment.
 
