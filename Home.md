@@ -22,6 +22,8 @@ If you're using textures with your materials, consider GIMP for editing and resi
 
 If you're new to GitHub, the first thing you should do is download the GitHub Desktop app here: [GitHub Desktop Download] (https://desktop.github.com/) 
 
+You can find an interactive tutorial of how the basics of GitHub work here: [Interactive tutorial] (https://try.github.io)
+
 Once the app is installed, open it and log in to your GitHub account. Follow the tutorial if you'd like. Then, go to the repository homepage. Click "Clone or Download," and select "Open in Desktop." The app has created a GitHub folder within your Documents folder; let it clone the repository there for ease of access. This may take some time.
 
 ![Cloning the project](https://github.com/emmakbat/EPRI-Wiki-Images/blob/master/Substation%20GitHub%20Home.PNG)
