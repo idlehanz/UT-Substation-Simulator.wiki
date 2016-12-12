@@ -15,6 +15,18 @@ The following statements are a basic overview of what was added and changed sinc
 -The flood lights have been rigged so that when a transformer goes down, not only does the substation light change, but the flood lights go down as well.   
 -A menu with basic functions have been added to increase the range of machines that can run the simulator. This includes resolution, frame rate, vertical sync, inversion of the mouse, field of view, a reload scene button, resume button, and quit button.     
 -Multiple lines of code were removed due to being obsolete. As the engine continues the update, it may not always show up in the debugger, but still break the program.   
-
-
-
+-City skyline has been added to the background to make it more apparent when the power goes down.  
+-The transformers have been labeled with switches moved inside the station.
+-The station yard has been opened up to allow the user to step outside the gate.   
+-An Easter egg has been added outside the confines of the station yard.
+  
+  
+Known bugs:  
+-The wires have been fixed, but there may be a chance as the engine updates or new pushes are made, problems may occur. Occasionally the wire nodes will collide with certain other objects causing the wires to become erratic. This is generally corrected by resetting the wire nodes or fixing any collider additions in the inspector that may arise.  
+-If the squirrel comes into contact with an object or mesh, it may send it into a loop. Pushing it around or out of the way should break the loop. On a positive note: it will look more like a real squirrels actions. As they say, it's not a bug, its a feature!  
+  
+Possibilities for future teams:  
+-The Hills have been carved in such a matter to allow for a vehicular scenario to occur. This could be a drunk driver, a runaway truck, etc...  
+-The trees could be made bigger and perhaps can have one fall into the yard.  
+-The panels could be made to be dynamic so that the switches could be made more realistic.  
+-Bounds would need to be to be implemented for outside the yard so the user will not fall into oblivion.  
