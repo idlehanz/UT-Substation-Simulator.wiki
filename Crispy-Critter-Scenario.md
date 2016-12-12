@@ -24,9 +24,11 @@ The following statements are a basic overview of what was added and changed sinc
 Known bugs:  
 -The wires have been fixed, but there may be a chance as the engine updates or new pushes are made, problems may occur. Occasionally the wire nodes will collide with certain other objects causing the wires to become erratic. This is generally corrected by resetting the wire nodes or fixing any collider additions in the inspector that may arise.  
 -If the squirrel comes into contact with an object or mesh, it may send it into a loop. Pushing it around or out of the way should break the loop. On a positive note: it will look more like a real squirrels actions. As they say, it's not a bug, its a feature!  
+-As mentioned earlier, watch out for updates to the engine. Any change can break the engine with no knowledge from the debugger.  
   
 Possibilities for future teams:  
 -The Hills have been carved in such a matter to allow for a vehicular scenario to occur. This could be a drunk driver, a runaway truck, etc...  
 -The trees could be made bigger and perhaps can have one fall into the yard.  
 -The panels could be made to be dynamic so that the switches could be made more realistic.  
+-Could make the change from Unity to UE4. UE4 can give grants for the sake of creation. Unity is great for prototyping, but UE4 may prove more useful for implementation.  
 -Bounds would need to be to be implemented for outside the yard so the user will not fall into oblivion.  
