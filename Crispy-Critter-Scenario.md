@@ -16,7 +16,7 @@ The following statements are a basic overview of what was added and changed sinc
 -A menu with basic functions have been added to increase the range of machines that can run the simulator. This includes resolution, frame rate, vertical sync, inversion of the mouse, field of view, a reload scene button, resume button, and quit button.     
 -Multiple lines of code were removed due to being obsolete. As the engine continues the update, it may not always show up in the debugger, but still break the program.   
 -City skyline has been added to the background to make it more apparent when the power goes down.  
--The transformers have been labeled with switches moved inside the station.
+-The transformers have been labeled with switches moved inside the station.  
 -The station yard has been opened up to allow the user to step outside the gate.   
 -An Easter egg has been added outside the confines of the station yard.
   
