@@ -15,6 +15,7 @@
 * "ESC" key should open the pause menu.
 * "Quit" button should open the pause menu.
 * "Quit" button text should be changed to "Back".
+* "Substation Simulation Event Selection" title text should be changed to "Substation Simulator Event Selection".
 
 ## Known Issues
 
