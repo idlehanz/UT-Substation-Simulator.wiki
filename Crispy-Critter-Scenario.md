@@ -36,3 +36,7 @@ Possibilities for future teams:
 ## Progression
 
 Watch the event unfold ➜ Interact with smoking _Transformer 2_ ➜ Pick up the _Scrapper_ hanging on the front outside wall of the _Control Room_ ➜ Climb the _Ladder_ behind _Transformer 2_ ➜ Left-click _Crispy Critter_ hit box located on top of _Transformer 2_ to remove remains ➜ Interact with _Transformer Breaker 2_ switch located inside the back door of the _Control Room_
+
+## Suggestions
+
+## Known Issues
