@@ -31,4 +31,8 @@ Possibilities for future teams:
 -The trees could be made bigger and perhaps can have one fall into the yard.  
 -The panels could be made to be dynamic so that the switches could be made more realistic.  
 -Could make the change from Unity to UE4. UE4 can give grants for the sake of creation. Unity is great for prototyping, but UE4 may prove more useful for implementation.  
--Bounds would need to be to be implemented for outside the yard so the user will not fall into oblivion.  
+-Bounds would need to be to be implemented for outside the yard so the user will not fall into oblivion. 
+
+## Progression
+
+Watch the event unfold ➜ Interact with smoking _Transformer 2_ ➜ Pick up the _Scrapper_ hanging on the front outside wall of the _Control Room_ ➜ Climb the _Ladder_ behind _Transformer 2_ ➜ Left-click _Crispy Critter_ hit box located on top of _Transformer 2_ to remove remains ➜ Interact with _Transformer Breaker 2_ switch located inside the back door of the _Control Room_
