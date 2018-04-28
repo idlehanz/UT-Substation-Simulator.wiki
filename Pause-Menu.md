@@ -1,4 +1,4 @@
-## Option - Function  
+## Option - Function (Selected with mouse cursor)
 
 **Resume** - Continues currently selected scenario  
 **Credits** - Opens credits menu  
