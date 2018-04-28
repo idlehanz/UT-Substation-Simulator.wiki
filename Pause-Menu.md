@@ -11,9 +11,9 @@
 ## Observations
 
 * "ESC" key preforms the same action as the "Resume" button in the pause menu.
-* "ESC" key preforms the action the "Back" button in the credits menu should. (See known issues)
-* "ESC" key preforms the action the "Back" button in the video settings menu should. (See known issues)
-* "ESC" key preforms the action the "Back" button in the audio settings menu should. (See known issues) 
+* "ESC" key preforms the action the "Back" button in the credits menu should. 
+* "ESC" key preforms the action the "Back" button in the video settings menu should. 
+* "ESC" key preforms the action the "Back" button in the audio settings menu should.  
 * The audio settings menu is blank.
 
 ## Suggestions
