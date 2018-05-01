@@ -41,4 +41,3 @@
 
 * The gates leading into the substation yard bug out if they hit the player while opening or closing.
 * The front door of the control room after being opened does not close upon further interaction.
-* Sometimes using the menus bugs movement.
