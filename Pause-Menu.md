@@ -29,3 +29,4 @@
 * "Back" button in credits menu opens event selection menu. Performs the same action as "Back to Menu" button.
 * "Back" button in video settings menu opens event selection menu. Performs the same action as "Back to Menu" button.
 * "Back" button in audio settings menu opens event selection menu. Performs the same action as "Back to Menu" button.
+* Sometimes using the pause menu bugs movement.
