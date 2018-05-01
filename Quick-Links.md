@@ -21,9 +21,3 @@ Here's a collection of links to documentation and manuals you may find useful in
 ####GIMP####
 
 [GIMP documentation](http://docs.gimp.org/2.8/en/)
-
-##Version Information##
-
-* Release 1 - UT class, 2015, Original effort, created substation yard, transformers and control house
-* Release 2 - (Emma Batson, EPRI intern) - added "swing set", external distribution pole, and wires (Emma also cleaned up the github resources)
-* Release 3 - UT class, 2016, Adding the "squirrel scenario"
