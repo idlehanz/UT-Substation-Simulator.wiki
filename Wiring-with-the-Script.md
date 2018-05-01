@@ -8,7 +8,7 @@ The current naming convention has the Wire Nodes lettered corresponding to their
 ***
 Adding wiring via the wiring script is easy, though not intuitive. After planning out your wiring route and implementing the devices you wish to interconnect, the user should select the node from which a wire will leave. This node will have a setting in the GUI called "Next Node" shown below, next to this setting is a small radio which when clicked will open a selection window:
 
-
+![picture1](https://github.com/idlehanz/UT-Substation-Simulator/blob/additionOfFilesTest/Picture1.png)
 
 From this window, you can select the destination Wire Node. There will not be a wire placed until the simulation runs, but it will appear. 
 These steps should be repeated for each wire that needs to be added. It is considered a best practice that wires should not appear to come from no-where. This means some creativity is required in the placement of ends of nodes. For two examples see either end of the Substation Wiring. The source end of the wiring is appearing from nowhere, however, it is placed in such a way that it cannot be seen by the player during the course of the game. Another possibility, shown at the city end of the substation wiring, shows the wires disappearing into the ground. This can be used to simulate underground wiring, as needed. 
