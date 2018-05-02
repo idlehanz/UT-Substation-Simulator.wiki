@@ -1,6 +1,6 @@
 ## Progression
 
-Watch the event unfold ➜ Pick up the _Scraper_ hanging on the front outside wall of the _Control Room_ ➜ Climb the _Ladder_ behind _Transformer 2_ ➜ Left-click _Crispy Critter_ to remove remains from transformer ➜ Interact with smoking _Transformer 2_ to repair it ➜ Interact with _Transformer Breaker 2_ switch located inside the back door of the _Control Room_ to restore power to the city.
+Watch the event unfold ➜ Pick up the _Scraper_ hanging on the front outside wall of the _Control Room_ ➜ Climb the _Ladder_ behind _Transformer 2_ ➜ Left-click _Crispy Critter_ to remove remains from transformer with _Scraper_ ➜ Interact with smoking _Transformer 2_ to repair it ➜ Interact with _Transformer Breaker 2_ switch located inside the back door of the _Control Room_ to restore power to the city.
 
 ## Observations
 
