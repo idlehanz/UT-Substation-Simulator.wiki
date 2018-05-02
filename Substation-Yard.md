@@ -38,7 +38,7 @@
 * Add more electromagnetic characteristics to the text notifications that pop up when you get close enough to power poles, breaker boxes, and transformers. (voltage, current, resistance, capacitance, inductance, impedance, frequency, wavelength)
 * Replace all instances of 'e' in text notifications with "E". 
 * Level out the ground the control room sits on.
-
+* Do something with the front room of the control room.
 
 ## Known Issues
 
