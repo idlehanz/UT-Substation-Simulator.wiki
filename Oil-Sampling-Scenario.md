@@ -3,9 +3,13 @@ The bucket will collect a sample of the oil, and when the user drops the bucket,
   
 ## Progression
 
-Pick up the _Syringe_ resting within the _Test Kit_ hanging on the front outside wall of the _Control Room_ ➜ Interact with the _Oil Port_ attached to the front left corner of _Transformer 2_ ➜ Interact with the _Test Kit_ hanging on the front outside wall of the _Control Room_
+Pick up the _Syringe_ resting within the _Test Kit_ hanging on the front outside wall of the _Control Room_ ➜ Interact with the _Oil Port_ attached to the front left corner of _Transformer 2_ to take a sample ➜ Interact with the _Test Kit_ hanging on the front outside wall of the _Control Room_ to send that sample off to the lab for analysis
 
 ## Observations
+
+* Gravity is disabled for syringe.
+* Syringe can only be picked up from the test kit and returned to is once per execution.
+* Can't return empty syringe back to test kit. 
 
 ## Suggestions
 
