@@ -13,5 +13,5 @@
 ## Release 4 - UT Team SP18-08
 
 * Contributed Event Selection Menu | UAV Crash Scenario | Oil Sampling Scenario | Transformer and Wiring Additions
-* Created wiki pages Event Selection Menu | Pause Menu | PC Controls | Substation Yard | UAV Crash Scenario | Wiring with the Script
+* Created wiki pages Event Selection Menu | Pause Menu | PC Controls | Substation Yard | UAV Crash Scenario | Wiring with the Script | Future Possibilities
 * Split wiki pages Lightning Strike and Oil Sample | Quick Links and Version Information
