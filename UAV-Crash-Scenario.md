@@ -4,14 +4,20 @@ Watch the event unfold âžœ Interact with smoking _Transformer 2_ to repair it âž
 
 ## Observations
 
-* Quad copter does not list as it changes directions and moves.
-* The quad copter's propellers are turned sideways.
+* Quadcopter does not list as it changes directions or moves.
+* Quadcopter's path is too angular.
+* Quadcopter is not flying with a face forward.
+* Quadcopter's propellers are turned sideways.
 
 ## Suggestions
 
-* Make it so the quad copter can be picked up.
-* Add a despawn for the quad copter after a set amount of time.
+* Make it so the quadcopter can be picked up.
+* More detailed interactions.
+* Add a trash can to throw quadcopter into.
+* Increase quadcopter's movement speed.
+* Remove ladder behind transformer 2 for this scenario.
+* Remove scraper and test kit from wall for this scenario.
 
 ## Known Issues
 
-* Despite the Blender model appearing solid when rendered in Unity its missing faces.
+* Despite the Blender model appearing solid when rendered in Unity it's missing faces.
