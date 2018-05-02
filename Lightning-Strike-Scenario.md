@@ -14,6 +14,7 @@ N/A
 * Remove oil port from front left corner of transformer 2 for this scenario.
 * Remove ladder from behind transformer 2 for this scenario. 
 * Remove test kit and scraper from the wall of the control room for this scenario.
+* Randomize which transformer gets struck by lightning.
 
 ## Known Issues
 
