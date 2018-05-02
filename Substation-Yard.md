@@ -1,5 +1,8 @@
 ## Observations
 
+* A debugging wand has been added to aid in the development and testing for any tool already within the engine or any that might be developed later. (Currently Disabled)
+* The flood lights have been rigged so that when a transformer goes down, not only does the substation light change, but the flood lights go down as well.
+* Transformer breaker switches correctly lighted in reverse.
 * The gates leading into the substation yard open and close in opposite directions.
 * Some of the light poles are too close to the power lines.
 * The breaker boxes for transformers 2 and 4 aren't facing inward like those for transformers 1 and 3.
