@@ -11,6 +11,7 @@ N/A
 * Add more detailed interactions to repair the transformer.
 * Remove oil port from front left corner of transformer 2 for this scenario.
 * Remove ladder from behind transformer 2 for this scenario. 
+* Remove test kit and scraper from the wall of the control room for this scenario.
 
 ## Known Issues
 
