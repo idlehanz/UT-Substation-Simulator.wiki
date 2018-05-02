@@ -1,6 +1,6 @@
 You'll primarily be [using GitHub with Unity](https://github.com/idlehanz/EPRI-Substation-Simulator/wiki/Using-the-Programs-Together#using-github-with-unity) or [using Blender with Unity.](https://github.com/idlehanz/EPRI-Substation-Simulator/wiki/Using-the-Programs-Together#using-blender-with-unity)
 
-##Using GitHub with Unity##
+## Using GitHub with Unity
 
 There are three major steps to making and committing changes to the model:
 
@@ -10,7 +10,7 @@ There are three major steps to making and committing changes to the model:
 
 [3. Merge your changes](https://github.com/idlehanz/EPRI-Substation-Simulator/wiki/Using-the-Programs-Together#merging-your-project)
 
-####Opening the Substation Model####
+## Opening the Substation Model
 
 To view or edit the substation project, you must first open Unity.
  
@@ -30,7 +30,7 @@ Unity will open the project.  The model is contained within a scene, which will 
 
 Make any edits necessary and save the scene and the project.  Please keep the file tree neat by placing assets into appropriate folders, especially when importing prefabs or materials.
 
-####Preparing to Merge####
+## Preparing to Merge
 
 Once you've made all your edits and saved them, you're ready to merge.
 
@@ -44,7 +44,7 @@ Also, though the gitignore file included in EPRI-Substation-Simulator should exc
 
 ![File Cleanup](https://github.com/emmakbat/EPRI-Wiki-Images/blob/master/Clean%20for%20Commit.PNG)
 
-####Merging Your Project####
+## Merging Your Project
 
 Open the GitHub desktop app.  Select the EPRI-Substation-Simulator repository.  The middle screen of the app should show any changes you've made to the folder, or read "No local changes" if no edits have been made.  Give your commit a summary and description, and select "Commit to Master."  When it's finished loading, click "Sync" toward the upper right-hand corner.
 
@@ -54,19 +54,19 @@ To check that your commit did in fact sync with the main GitHub repository, find
 
 You are officially a contributor. 
 
-##Using Blender with Unity##
+## Using Blender with Unity
 
 First, Unity's manual has a good, quick guide to [Art Asset Best Practices](http://docs.unity3d.com/500/Documentation/Manual/HOWTO-ArtAssetBestPracticeGuide.html) which you should check out if you've got any questions after reading this Wiki.
 
 Second, you should *definitely* be using Blender for modeling. The interface can be really confusing, but there are fantastic resources out there and it has way more capabilities than Unity's modeling software, which is very basic and really only usable if all your model needs is cubes and cylinders with only one color.
 
-####Protocol####
+## Protocol
 
 When you create an object in Blender, do not save it for import as a blend file. It gets kind of buggy when Unity attempts to render it. Export it as an fbx file into the Prefabs folder within the Unity project files.  If you need to edit it later, Blender does support the import of .fbx files.
 
 When creating an object in Blender with multiple meshes, select all meshes that will use the same material and press Ctrl + J to merge them into one object.  This takes less power to render and makes applying materials in Unity much easier.
 
-####Materials and Textures####
+## Materials and Textures
 
 Also note that Unity has fairly advanced lighting and materials tools. Though Blender has similar capabilities, you may find Unity's tools more user-friendly and better-documented. Blender is far better for creating meshes, but unless you're already familiar with Blender, keep Unity in mind when creating materials.
 
