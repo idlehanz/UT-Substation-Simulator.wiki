@@ -12,3 +12,7 @@ Adding wiring via the wiring script is easy, though not intuitive. After plannin
 
 From this window, you can select the destination Wire Node. There will not be a wire placed until the simulation runs, but it will appear. 
 These steps should be repeated for each wire that needs to be added. It is considered a best practice that wires should not appear to come from no-where. This means some creativity is required in the placement of ends of nodes. For two examples see either end of the Substation Wiring. The source end of the wiring is appearing from nowhere, however, it is placed in such a way that it cannot be seen by the player during the course of the game. Another possibility, shown at the city end of the substation wiring, shows the wires disappearing into the ground. This can be used to simulate underground wiring, as needed. 
+
+## Known Issues
+***
+* The wires have been fixed, but there may be a chance as the engine updates or new pushes are made, problems may occur. Occasionally the wire nodes will collide with certain other objects causing the wires to become erratic. This is generally corrected by resetting the wire nodes or fixing any collider additions in the inspector that may arise.
