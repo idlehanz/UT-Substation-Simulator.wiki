@@ -1,8 +1,6 @@
 Here's a collection of links to documentation and manuals you may find useful in figuring out the programs, though keep in mind that Google is also an excellent resource.  At the bottom of the page is a record of version information.
 
-##Quick Links##
-
-####Unity####
+## Unity
 
 [Unity Manual](http://docs.unity3d.com/Manual/index.html)
 
@@ -12,12 +10,12 @@ Here's a collection of links to documentation and manuals you may find useful in
 
 [Answers Forum](http://answers.unity3d.com/?_ga=1.19195966.766119302.1467126236)--see if someone else has already asked your question, or pose one to the community
 
-####Blender####
+## Blender
 
 [Blender Manual](https://www.blender.org/manual/contents.html)
 
 [Blender Wikibook](https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro)--very good text-based Blender tutorials
 
-####GIMP####
+## GIMP
 
 [GIMP documentation](http://docs.gimp.org/2.8/en/)
