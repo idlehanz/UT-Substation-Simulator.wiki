@@ -1,3 +1,5 @@
+In the Lightning Strike Scenario a bolt of lightning strikes a transformer resulting in a power outage to the city. It is the users job to repair the transformer and return power to the city.
+
 ## Progression
 
 Watch the event unfold ➜ Interact with the smoking _Transformer 2_ to repair it ➜ Interact with the _Transformer Breaker 2_ switch located inside the back door of the _Control Room_ to turn the power back on in the city
