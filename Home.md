@@ -4,11 +4,11 @@ This is an EPRI suggested and mentored project for University of Tennessee senio
 
 This is where you will see notes on building the simulator, see the progression of the project over time, and tips and tricks for working in the Blender and/or Unity environment.
 
-[**Skip the Basics (to Using the Programs Together)>>**](https://github.com/idlehanz/EPRI-Substation-Simulator/wiki/Using-the-Programs-Together)
+[**Skip the Basics (Using the Programs Together) >>**](https://github.com/idlehanz/EPRI-Substation-Simulator/wiki/Using-the-Programs-Together)
 
-[**Quicklinks/Version Information >>**](https://github.com/idlehanz/EPRI-Substation-Simulator/wiki/Quick-Links-and-Version-Information)
+[**Quicklinks >>**](https://github.com/idlehanz/EPRI-Substation-Simulator/wiki/Quick-Links-and-Version-Information)
 
-##Download Your Editors##
+## Download Your Editors
 
 First, get the latest version of Unity at: [Unity 3d download](http://unity3d.com/get-unity/download)
 
@@ -16,9 +16,7 @@ Next, you will probably want Blender to create or modify 3D objects. [Blender do
 
 If you're using textures with your materials, consider GIMP for editing and resizing; textures with sidelegnths powers of 2 are easiest on Unity (eg 512 x 128, 256 x 256) and PNG is the preferred filetype. [GIMP download] (http://www.gimp.org/downloads/)
 
-##The Very Basics##
-
-###Using GitHub###
+## Using GitHub
 
 If you're new to GitHub, the first thing you should do is download the GitHub Desktop app here: [GitHub Desktop Download] (https://desktop.github.com/) 
 
@@ -34,8 +32,8 @@ The tree at the top of the screen shows a history of branches, changes, and merg
 
 ![The desktop app](https://github.com/emmakbat/EPRI-Wiki-Images/blob/master/GitHub%20Desktop%20App.PNG)
 
-###Learning Unity###
+## Learning Unity
 
 If you're new, Unity looks complicated, but its [documentation is good] (http://docs.unity3d.com/Manual/index.html) and there are [lots of tutorials](http://unity3d.com/learn/tutorials).  Most quick questions and error messages have been solved somewhere on Google, in Unity's forums or StackOverflow.  
 
-[**Next (Using the Programs Together)>>**](https://github.com/idlehanz/EPRI-Substation-Simulator/wiki/Using-the-Programs-Together)
+[**Next (Using the Programs Together) >>**](https://github.com/idlehanz/EPRI-Substation-Simulator/wiki/Using-the-Programs-Together)
