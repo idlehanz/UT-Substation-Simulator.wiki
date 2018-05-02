@@ -1,3 +1,5 @@
+In the Crispy Critter Scenario a squirrel finds its way onto a high-voltage transformer and causes a power outage in the city. It is the users job to remove the remains of the squirrel, repair the transformer, and return power to the city.
+
 ## Progression
 
 Watch the event unfold ➜ Pick up the _Scraper_ hanging on the front outside wall of the _Control Room_ ➜ Climb the _Ladder_ behind _Transformer 2_ ➜ Left-click _Crispy Critter_ to remove its remains from transformer with the _Scraper_ ➜ Interact with smoking _Transformer 2_ to repair it ➜ Interact with _Transformer Breaker 2_ switch located inside the back door of the _Control Room_ to restore power to the city
