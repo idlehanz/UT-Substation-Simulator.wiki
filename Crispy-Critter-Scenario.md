@@ -27,6 +27,7 @@ Watch the event unfold ➜ Pick up the _Scraper_ hanging on the front outside wa
 * Increase squirrel movement speed.
 * Remove the ladder.
 * Remove oil port from the front left corner of transformer for this scenario.
+* Scraper probably shouldn't be mounted on wall.
 
 ## Known Issues
 
