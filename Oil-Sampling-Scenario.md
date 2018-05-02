@@ -13,7 +13,7 @@ Pick up the _Syringe_ resting within the _Test Kit_ hanging on the front outside
 * Remove ladder from behind transformer 2 for this scenario.
 * Add more detailed interactions. 
 * Test kit probably shouldn't be mounted on wall.
-* remove scraper from wall in this scenario.
+* Remove scraper from wall in this scenario.
 
 ## Known Issues
 
