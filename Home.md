@@ -6,7 +6,7 @@ This is where you will see notes on building the simulator, see the progression 
 
 [**Skip the Basics (Using the Programs Together) >>**](https://github.com/idlehanz/EPRI-Substation-Simulator/wiki/Using-the-Programs-Together)
 
-[**Quicklinks >>**](https://github.com/idlehanz/EPRI-Substation-Simulator/wiki/Quick-Links-and-Version-Information)
+[**Quick Links >>**](https://github.com/idlehanz/EPRI-Substation-Simulator/wiki/Quick-Links-and-Version-Information)
 
 ## Download Your Editors
 
