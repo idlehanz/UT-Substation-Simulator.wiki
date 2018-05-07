@@ -16,7 +16,7 @@
 * "Quit" button should open the pause menu.
 * "Quit" button text should be changed to "Back".
 * "Substation Simulation Event Selection" title text should be changed to "Substation Simulator Event Selection".
-
+*  Color scene could be enhanced to coordinate more with the Substation Simulator.
 ## Known Issues
 
-N/A  
+*Sometimes when an event is selected, the lights in the scenario won't turn on.
