@@ -42,4 +42,4 @@ Watch the event unfold ➜ Pick up the _Scraper_ hanging on the front outside wa
 * Scraper can only be picked up and placed back on the wall where it starts once.
 * Squirrel chars not upon electrocution but if you repair the transformer and turn on the power before or after removing it.
 * If you repair the transformer and turn back on the transformer before removing the squirrel subsequent interactions with the transformer result in the user being flung away from it.
-* If the squirrel comes into contact with an object or mesh, it may send it into a loop. Pushing it around or out of the way should break the loop. On a positive note: it will look more like a real squirrels actions. As they say, it's not a bug, its a feature!
+* If the squirrel comes into contact with an object or mesh, it may send it into a loop. Pushing it around or out of the way should break the loop.
