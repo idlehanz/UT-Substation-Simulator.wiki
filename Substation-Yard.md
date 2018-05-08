@@ -1,6 +1,10 @@
 ## Observations
 
 * A debugging wand has been added to aid in the development and testing for any tool already within the engine or any that might be developed later. (Currently Disabled)
+* "Swing Set" added by EPRI Intern has been disabled.
+* Event Selection terminals have been disabled.
+* Unicorn flood scenario has been disabled.
+* Oil sampling buckets have been disabled.
 * The flood lights have been rigged so that when a transformer goes down, not only does the substation light change, but the flood lights go down as well.
 * Transformer breaker switches correctly lighted in reverse.
 * The gates leading into the substation yard open and close in opposite directions.
