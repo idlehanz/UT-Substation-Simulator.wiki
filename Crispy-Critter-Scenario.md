@@ -7,6 +7,7 @@ Watch the event unfold ➜ Pick up the _Scraper_ hanging on the front outside wa
 ## Observations
 
 * The squirrel has been set to navigate paths within the substation using way-points. When the squirrel reaches the top of the transformer, it will be pinned to the transformer and the transformer will shut off.
+* Squirrel now only has one path.
 * The squirrel has been created in Blender with animations. Right now, the mesh can walk and climb.
 * A basic plastic scraper has been added so that the user can safely remove the squirrel.  
 * Squirrel doesn't appear to be grabbing anything when in the process of getting electrocuted.
