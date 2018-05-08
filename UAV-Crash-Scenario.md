@@ -25,3 +25,4 @@ Watch the event unfold âžœ Interact with smoking _Transformer 2_ to repair it âž
 ## Known Issues
 
 * Despite the Blender model appearing solid when rendered in Unity it's missing faces.
+* Quadcopter's propellers were turned sideways by mistake.
