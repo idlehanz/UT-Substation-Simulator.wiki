@@ -19,4 +19,4 @@
 *  Color scene could be enhanced to coordinate more with the Substation Simulator.
 ## Known Issues
 
-*Sometimes when an event is selected, the lights in the scenario won't turn on.
+* Sometimes when an event is selected, the lights in the scenario won't turn on.
